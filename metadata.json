@@ -11,15 +11,15 @@
       "validation": {
         "title_prefix": "AdGuard DNS filter"
       },
-      "rule_count": 207283,
+      "rule_count": 207433,
       "rule_object_count": null,
-      "match_entry_count": 207187,
+      "match_entry_count": 207337,
       "upstream": {
         "title": "AdGuard DNS filter",
         "description": "Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.",
         "homepage": "https://github.com/AdguardTeam/AdguardSDNSFilter",
         "license": "https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE",
-        "last modified": "2026-12-18T12:12:37.872Z",
+        "last modified": "2026-12-18T22:07:35.869Z",
         "source name": "AdGuard Base filter ad servers",
         "source": "https://adguardteam.github.io/AdguardFilters/BaseFilter/sections/adservers.txt",
         "good": "||doubleclick.net^$third-party",
@@ -134,7 +134,7 @@
         "watson news app for ios https": "//github.com/AdguardTeam/AdguardFilters/issues/4524"
       },
       "conversion": {
-        "compiled_rule_count": 207187,
+        "compiled_rule_count": 207337,
         "badfilter_rules": [
           "||tn.porngo.xxx^$badfilter",
           "||pl.ua^$badfilter",
@@ -286,8 +286,8 @@
       "source_type": "remote",
       "download_url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "sha256": {
-        "sources/adguard-dns-filter.txt": "36ca8b291332ba440853d7f3dd2c418375fc003fa61b8b890bc2db0d705e8673",
-        "adguard-dns-filter.srs": "0e62fb477e581eed4e61c51ad85d09d6507b10dbe11408a687259c8919f4319c"
+        "sources/adguard-dns-filter.txt": "c22c8188242a65b2997793b18b71797eb6afb9192bdb9ee276b1689fbe247d02",
+        "adguard-dns-filter.srs": "6ab07970e98a976e2090b2ae9fd4aae8fc82d1bca9aa51ba874be394c3d11407"
       }
     },
     {
@@ -1234,23 +1234,23 @@
         ],
         "count_field": "entries"
       },
-      "rule_count": 218576,
+      "rule_count": 218884,
       "rule_object_count": null,
-      "match_entry_count": 218576,
+      "match_entry_count": 218884,
       "upstream": {
-        "version": "202612181106",
+        "version": "202612182117",
         "title": "oisd big",
         "description": "Block. Don't break.",
         "syntax": "Adblock Plus Filter List",
-        "entries": "218576",
-        "last modified": "2026-12-18T11:06:46+0000",
+        "entries": "218884",
+        "last modified": "2026-12-18T21:17:40+0000",
         "expires": "1 hours",
         "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
         "maintainer": "Stephan van Ruth",
         "homepage": "https://oisd.nl"
       },
       "conversion": {
-        "compiled_rule_count": 218576,
+        "compiled_rule_count": 218884,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -1262,8 +1262,8 @@
       "source_type": "remote",
       "download_url": "https://big.oisd.nl/",
       "sha256": {
-        "sources/oisd-big.txt": "830bd9c9e5fcea7afdb0ab1afb58404328bc4c85289dc09ad50c4095a67fad77",
-        "oisd-big.srs": "dcfcfeee41448dc6c472f0ea37a2aa605f49f371911c80a442395ffceb6d9d3d"
+        "sources/oisd-big.txt": "6299e608c2c75c78b9a66b5d92d585a7eb97e42f3969a6a058c57d6735fa5f41",
+        "oisd-big.srs": "21f9a9e80ddf5f5644a4a01e014d18a1d1ce4ac3830c9eaf8537e8141fe9c909"
       }
     },
     {
@@ -1280,23 +1280,23 @@
         ],
         "count_field": "entries"
       },
-      "rule_count": 69234,
+      "rule_count": 69346,
       "rule_object_count": null,
-      "match_entry_count": 69234,
+      "match_entry_count": 69346,
       "upstream": {
-        "version": "202612180905",
+        "version": "202612182119",
         "title": "oisd small",
         "description": "Block. Don't break.",
         "syntax": "Adblock Plus Filter List",
-        "entries": "69234",
-        "last modified": "2026-12-18T09:05:59+0000",
+        "entries": "69346",
+        "last modified": "2026-12-18T21:19:16+0000",
         "expires": "1 hours",
         "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
         "maintainer": "Stephan van Ruth",
         "homepage": "https://oisd.nl"
       },
       "conversion": {
-        "compiled_rule_count": 69234,
+        "compiled_rule_count": 69346,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -1308,8 +1308,8 @@
       "source_type": "remote",
       "download_url": "https://small.oisd.nl/",
       "sha256": {
-        "sources/oisd-small.txt": "f246477e0ecd465edb370527b87027e5106585dfe91a7ca50ab31848b574c5eb",
-        "oisd-small.srs": "9c150ee061965d7d41c2992c1793d16b1c72cefa6eb93d94a049f96a13d4376f"
+        "sources/oisd-small.txt": "71d4639ef7e3d1af0765e9b24d2fe4bec1a74a2790dbcca1a75006d64b19164c",
+        "oisd-small.srs": "a6dec6bfd52aea044c29425c47db25993ab61e01a2dfc8b0b4949af984936e05"
       }
     }
   ]
