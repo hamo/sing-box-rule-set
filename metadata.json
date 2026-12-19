@@ -11,15 +11,15 @@
       "validation": {
         "title_prefix": "AdGuard DNS filter"
       },
-      "rule_count": 207433,
+      "rule_count": 207514,
       "rule_object_count": null,
-      "match_entry_count": 207337,
+      "match_entry_count": 207418,
       "upstream": {
         "title": "AdGuard DNS filter",
         "description": "Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.",
         "homepage": "https://github.com/AdguardTeam/AdguardSDNSFilter",
         "license": "https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE",
-        "last modified": "2026-12-18T22:07:35.869Z",
+        "last modified": "2026-12-19T04:09:43.176Z",
         "source name": "AdGuard Base filter ad servers",
         "source": "https://adguardteam.github.io/AdguardFilters/BaseFilter/sections/adservers.txt",
         "good": "||doubleclick.net^$third-party",
@@ -134,7 +134,7 @@
         "watson news app for ios https": "//github.com/AdguardTeam/AdguardFilters/issues/4524"
       },
       "conversion": {
-        "compiled_rule_count": 207337,
+        "compiled_rule_count": 207418,
         "badfilter_rules": [
           "||tn.porngo.xxx^$badfilter",
           "||pl.ua^$badfilter",
@@ -286,8 +286,8 @@
       "source_type": "remote",
       "download_url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "sha256": {
-        "sources/adguard-dns-filter.txt": "c22c8188242a65b2997793b18b71797eb6afb9192bdb9ee276b1689fbe247d02",
-        "adguard-dns-filter.srs": "6ab07970e98a976e2090b2ae9fd4aae8fc82d1bca9aa51ba874be394c3d11407"
+        "sources/adguard-dns-filter.txt": "58631daa072a4b129551957cc830c3ed1c9450d5c9c4b89e595bf81a579f788b",
+        "adguard-dns-filter.srs": "fe3615677f55a1e227f8e2f4fbb0e84d83cba50904eb2eb5f441b7d3a3bf5bf8"
       }
     },
     {
@@ -510,9 +510,9 @@
         "title_prefix": "HaGeZi's Threat Intelligence Feeds",
         "count_field": "number of entries"
       },
-      "rule_count": 848300,
+      "rule_count": 865864,
       "rule_object_count": null,
-      "match_entry_count": 848300,
+      "match_entry_count": 865864,
       "upstream": {
         "title": "HaGeZi's Threat Intelligence Feeds - a serious security boost (recommended)",
         "description": "This blocklist targets malware, cryptojacking, scams, spam, and phishing. It blocks domains known for spreading malware, running phishing attacks, and hosting command-and-control servers.",
@@ -522,13 +522,13 @@
         "issues": "https://github.com/hagezi/dns-blocklists/issues",
         "disclaimer": "https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer",
         "expires": "8 hours",
-        "last modified": "18 Dec 2026 07:35 UTC",
-        "version": "2026.1218.0735.58",
+        "last modified": "18 Dec 2026 22:27 UTC",
+        "version": "2026.1218.2227.25",
         "syntax": "AdBlock",
-        "number of entries": "848300"
+        "number of entries": "865864"
       },
       "conversion": {
-        "compiled_rule_count": 848300,
+        "compiled_rule_count": 865864,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -540,8 +540,8 @@
       "source_type": "remote",
       "download_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.txt",
       "sha256": {
-        "sources/hagezi-tif-full.txt": "c0a19da39909b99c16ded565638308879da2f2852814b324c4771b8fae1f6f4b",
-        "hagezi-tif-full.srs": "5a1abf516939ec915606d16a548610ee32fdbaa740c62ed0fd9a39717679c942"
+        "sources/hagezi-tif-full.txt": "e4480a2e69c8ea663e6d6947409f6169baaf6cc4d340d316ef963f50785c697f",
+        "hagezi-tif-full.srs": "40455d965a16c65da4b2d4b60f961419a00aa74282a0ed487ee7df40952111f9"
       }
     },
     {
@@ -556,9 +556,9 @@
         "title_prefix": "HaGeZi's Multi PRO -",
         "count_field": "number of entries"
       },
-      "rule_count": 236496,
+      "rule_count": 236690,
       "rule_object_count": null,
-      "match_entry_count": 236496,
+      "match_entry_count": 236690,
       "upstream": {
         "title": "HaGeZi's Multi PRO - extended protection (recommended)",
         "description": "Big broom edition. Cleans up the internet and protects your privacy. Blocks ads, trackers, metrics, telemetry, phishing, malware, scams, fakes, cryptojacking, and other junk.",
@@ -568,13 +568,13 @@
         "issues": "https://github.com/hagezi/dns-blocklists/issues",
         "disclaimer": "https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer",
         "expires": "8 hours",
-        "last modified": "18 Dec 2026 07:46 UTC",
-        "version": "2026.1218.0746.19",
+        "last modified": "18 Dec 2026 22:38 UTC",
+        "version": "2026.1218.2238.03",
         "syntax": "AdBlock",
-        "number of entries": "236496"
+        "number of entries": "236690"
       },
       "conversion": {
-        "compiled_rule_count": 236496,
+        "compiled_rule_count": 236690,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -586,8 +586,8 @@
       "source_type": "remote",
       "download_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt",
       "sha256": {
-        "sources/hagezi-pro.txt": "dc854df5eac4f40e1563aee54ca1d64f74b8b32de145e570a7af7a5183bc5a6e",
-        "hagezi-pro.srs": "55abef8009683ccc79301933762c82579893dd37a7783b63974b21cf9d76cf20"
+        "sources/hagezi-pro.txt": "b7f4a30da05e2a45e63ea3c7302887f7e628b8869c1f0a5e93826986c2c1a893",
+        "hagezi-pro.srs": "1de7e639063f61dae5228fef3d3cbb79c8306368bc4a9affeb952c9672b1c0c6"
       }
     },
     {
@@ -602,9 +602,9 @@
         "title_prefix": "HaGeZi's Threat Intelligence Feeds - medium version",
         "count_field": "number of entries"
       },
-      "rule_count": 291862,
+      "rule_count": 298593,
       "rule_object_count": null,
-      "match_entry_count": 291862,
+      "match_entry_count": 298593,
       "upstream": {
         "title": "HaGeZi's Threat Intelligence Feeds - medium version (best for browser/mobile ad blockers)",
         "description": "A medium-sized version of the TIF list, built for ad blockers that struggle with the full-size version. Includes only the most important feeds.",
@@ -613,13 +613,13 @@
         "issues": "https://github.com/hagezi/dns-blocklists/issues",
         "disclaimer": "https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer",
         "expires": "8 hours",
-        "last modified": "18 Dec 2026 07:39 UTC",
-        "version": "2026.1218.0739.21",
+        "last modified": "18 Dec 2026 22:30 UTC",
+        "version": "2026.1218.2230.58",
         "syntax": "AdBlock",
-        "number of entries": "291862"
+        "number of entries": "298593"
       },
       "conversion": {
-        "compiled_rule_count": 291862,
+        "compiled_rule_count": 298593,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -631,8 +631,8 @@
       "source_type": "remote",
       "download_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.medium.txt",
       "sha256": {
-        "sources/hagezi-tif-medium.txt": "75b51703f0581725fc1d7f8db736fb0f45ce65169b43a4e9f9cd2e9d90ea1cdc",
-        "hagezi-tif-medium.srs": "6d241f8d8f068ace48162c545d3f2be731e0905b86f76fcbf2c8dfc8cc0673de"
+        "sources/hagezi-tif-medium.txt": "a1a5e7422fd6c2a889bad3cd8933f5d33cf7d44f07cd55a3c0a96eb082ca5b88",
+        "hagezi-tif-medium.srs": "8ea78f4184f80f559183f26072935fa346401294e9453b26200e875f24dffa32"
       }
     },
     {
@@ -647,9 +647,9 @@
         "title_prefix": "HaGeZi's Threat Intelligence Feeds - mini version",
         "count_field": "number of entries"
       },
-      "rule_count": 126367,
+      "rule_count": 126554,
       "rule_object_count": null,
-      "match_entry_count": 126367,
+      "match_entry_count": 126554,
       "upstream": {
         "title": "HaGeZi's Threat Intelligence Feeds - mini version (best for browser/mobile ad blockers)",
         "description": "A size-optimized version of the TIF Medium list, for ad blockers that even struggle with that one.",
@@ -658,13 +658,13 @@
         "issues": "https://github.com/hagezi/dns-blocklists/issues",
         "disclaimer": "https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer",
         "expires": "8 hours",
-        "last modified": "18 Dec 2026 07:40 UTC",
-        "version": "2026.1218.0740.04",
+        "last modified": "18 Dec 2026 22:31 UTC",
+        "version": "2026.1218.2231.44",
         "syntax": "AdBlock",
-        "number of entries": "126367"
+        "number of entries": "126554"
       },
       "conversion": {
-        "compiled_rule_count": 126367,
+        "compiled_rule_count": 126554,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -676,8 +676,8 @@
       "source_type": "remote",
       "download_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.mini.txt",
       "sha256": {
-        "sources/hagezi-tif-mini.txt": "520f725993bc768a9e06228758cd5b3e531fc63cbacd9e04191c13d8d07afa7f",
-        "hagezi-tif-mini.srs": "a2a3dca3922494697f59bb50afc9eff559317a8d5bc3d52bf6a695566025b76a"
+        "sources/hagezi-tif-mini.txt": "1abc76369ec291ee60f6e24176e9c8752700cbf48024616819b3af73ad07035a",
+        "hagezi-tif-mini.srs": "107c6761dbcb04805f02d7d50e978546ea0805b406c469d7d1bb2e0b774a05a3"
       }
     },
     {
@@ -703,8 +703,8 @@
         "issues": "https://github.com/hagezi/dns-blocklists/issues",
         "disclaimer": "https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer",
         "expires": "8 hours",
-        "last modified": "11 Dec 2026 22:17 UTC",
-        "version": "2026.1211.2217.40",
+        "last modified": "18 Dec 2026 22:17 UTC",
+        "version": "2026.1218.2217.30",
         "syntax": "AdBlock",
         "number of entries": "375"
       },
@@ -721,7 +721,7 @@
       "source_type": "remote",
       "download_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.amazon.txt",
       "sha256": {
-        "sources/hagezi-native-amazon.txt": "084cb33a1efc9a4bea2cf6f349af02c79e4e1be1b99b43ecc10fd2c1c37806a4",
+        "sources/hagezi-native-amazon.txt": "b24783c8445dca321ac397674d19027a79199e31451fbaecf8bd8faa8c614a46",
         "hagezi-native-amazon.srs": "7cb74704fbb4cd2f0e34add9ed77ba1801d7a7891815eb597f12c9eb916c73e8"
       }
     },
@@ -737,9 +737,9 @@
         "title_prefix": "HaGeZi's Apple Tracker",
         "count_field": "number of entries"
       },
-      "rule_count": 98,
+      "rule_count": 97,
       "rule_object_count": null,
-      "match_entry_count": 98,
+      "match_entry_count": 97,
       "upstream": {
         "title": "HaGeZi's Apple Tracker - blocks built-in trackers from devices, apps, and OSes!",
         "description": "Blocks the Apple native trackers baked into devices, services, and operating systems that quietly track what you do.",
@@ -748,13 +748,13 @@
         "issues": "https://github.com/hagezi/dns-blocklists/issues",
         "disclaimer": "https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer",
         "expires": "8 hours",
-        "last modified": "10 Dec 2026 06:31 UTC",
-        "version": "2026.1210.0631.54",
+        "last modified": "18 Dec 2026 22:17 UTC",
+        "version": "2026.1218.2217.20",
         "syntax": "AdBlock",
-        "number of entries": "98"
+        "number of entries": "97"
       },
       "conversion": {
-        "compiled_rule_count": 98,
+        "compiled_rule_count": 97,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -766,8 +766,8 @@
       "source_type": "remote",
       "download_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.apple.txt",
       "sha256": {
-        "sources/hagezi-native-apple.txt": "ad921b4ac50c563628ab8cd43824319bb474fa14e5cbc3890c05278d6a008f68",
-        "hagezi-native-apple.srs": "a9fb394999cb970573643dfcf7169c1eaff4207091f61675edf4da373de9a7bb"
+        "sources/hagezi-native-apple.txt": "cb45c0d2a27e0929ec7aff12affc62702ac0e32d225fa553151ce950b0051a5c",
+        "hagezi-native-apple.srs": "87001cdfc3bc7c089db1f546cea39c5ccf0b9efbc00dc171683ec4a255ea3bc0"
       }
     },
     {
@@ -827,9 +827,9 @@
         "title_prefix": "HaGeZi's Microsoft Tracker",
         "count_field": "number of entries"
       },
-      "rule_count": 400,
+      "rule_count": 401,
       "rule_object_count": null,
-      "match_entry_count": 400,
+      "match_entry_count": 401,
       "upstream": {
         "title": "HaGeZi's Microsoft Tracker - blocks built-in trackers from devices, apps, and OSes!",
         "description": "Blocks the Microsoft native trackers baked into devices, services, and operating systems that quietly track what you do.",
@@ -838,13 +838,13 @@
         "issues": "https://github.com/hagezi/dns-blocklists/issues",
         "disclaimer": "https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer",
         "expires": "8 hours",
-        "last modified": "11 Dec 2026 22:17 UTC",
-        "version": "2026.1211.2217.48",
+        "last modified": "18 Dec 2026 22:17 UTC",
+        "version": "2026.1218.2217.38",
         "syntax": "AdBlock",
-        "number of entries": "400"
+        "number of entries": "401"
       },
       "conversion": {
-        "compiled_rule_count": 400,
+        "compiled_rule_count": 401,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -856,8 +856,8 @@
       "source_type": "remote",
       "download_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.winoffice.txt",
       "sha256": {
-        "sources/hagezi-native-microsoft.txt": "37e60dd4b478f3325f3ceead5c69ba1baaaa644828ce6e9055e635f75e3f4f05",
-        "hagezi-native-microsoft.srs": "51d843dd263e95bd926b99b0208a20afd94551a6d99368f179a8ea20899ca257"
+        "sources/hagezi-native-microsoft.txt": "fc73a96c5eda09f48c8fd309501075c0b5000fe48958a4e09a965c2cd010642e",
+        "hagezi-native-microsoft.srs": "b731b4d19c9c0fc7fce4765f06c9bef474f73095a889941d1123804d76d82cfb"
       }
     },
     {
@@ -883,8 +883,8 @@
         "issues": "https://github.com/hagezi/dns-blocklists/issues",
         "disclaimer": "https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer",
         "expires": "8 hours",
-        "last modified": "11 Dec 2026 22:19 UTC",
-        "version": "2026.1211.2219.24",
+        "last modified": "18 Dec 2026 22:19 UTC",
+        "version": "2026.1218.2219.17",
         "syntax": "AdBlock",
         "number of entries": "194"
       },
@@ -901,7 +901,7 @@
       "source_type": "remote",
       "download_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.samsung.txt",
       "sha256": {
-        "sources/hagezi-native-samsung.txt": "ffd5bee0da9d5a3d2d138ee330dfe764a0b09b9d6633bdead37e70f6591918dd",
+        "sources/hagezi-native-samsung.txt": "b639b05c7765a3cba8edc9dee3e9123f33ea83943e97852787ce5bd3ef72e483",
         "hagezi-native-samsung.srs": "33868c8fa8bf9819fc2dd7fa666ab6a04364fe9c0e94cef070bc6748d9d2af2d"
       }
     },
@@ -917,9 +917,9 @@
         "title_prefix": "HaGeZi's TikTok Tracker",
         "count_field": "number of entries"
       },
-      "rule_count": 542,
+      "rule_count": 541,
       "rule_object_count": null,
-      "match_entry_count": 542,
+      "match_entry_count": 541,
       "upstream": {
         "title": "HaGeZi's TikTok Tracker - blocks built-in trackers from devices, apps, and OSes!",
         "description": "Blocks the TikTok native trackers baked into devices, services, and operating systems that quietly track what you do.",
@@ -928,13 +928,13 @@
         "issues": "https://github.com/hagezi/dns-blocklists/issues",
         "disclaimer": "https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer",
         "expires": "8 hours",
-        "last modified": "11 Dec 2026 22:18 UTC",
-        "version": "2026.1211.2218.08",
+        "last modified": "18 Dec 2026 22:18 UTC",
+        "version": "2026.1218.2218.00",
         "syntax": "AdBlock",
-        "number of entries": "542"
+        "number of entries": "541"
       },
       "conversion": {
-        "compiled_rule_count": 542,
+        "compiled_rule_count": 541,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -946,8 +946,8 @@
       "source_type": "remote",
       "download_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.tiktok.txt",
       "sha256": {
-        "sources/hagezi-native-tiktok.txt": "8d6f23d4bd769835a23c3848ca06ee4d4ce9540ccf54629355acdbc26d86e49d",
-        "hagezi-native-tiktok.srs": "3d6c17952d98351720bebdd7474e9e61822f505c84c29471cf2e847ef5f3986e"
+        "sources/hagezi-native-tiktok.txt": "dee01b6bff182704b06414b64b57bbcf4851dc5dc5f8bbcca6b58e798df5a3ae",
+        "hagezi-native-tiktok.srs": "4ec5b7ae6be0689607b1fcced2534ccb68d570432657f31601c3d86cdf078453"
       }
     },
     {
@@ -962,9 +962,9 @@
         "title_prefix": "HaGeZi's TikTok Extended Tracker",
         "count_field": "number of entries"
       },
-      "rule_count": 1005,
+      "rule_count": 1004,
       "rule_object_count": null,
-      "match_entry_count": 1005,
+      "match_entry_count": 1004,
       "upstream": {
         "title": "HaGeZi's TikTok Extended Tracker - blocks built-in trackers from devices, apps, and OSes!",
         "description": "Blocks the TikTok native trackers baked into devices, services, and operating systems that quietly track what you do.",
@@ -973,13 +973,13 @@
         "issues": "https://github.com/hagezi/dns-blocklists/issues",
         "disclaimer": "https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer",
         "expires": "8 hours",
-        "last modified": "11 Dec 2026 22:18 UTC",
-        "version": "2026.1211.2218.20",
+        "last modified": "18 Dec 2026 22:18 UTC",
+        "version": "2026.1218.2218.13",
         "syntax": "AdBlock",
-        "number of entries": "1005"
+        "number of entries": "1004"
       },
       "conversion": {
-        "compiled_rule_count": 1005,
+        "compiled_rule_count": 1004,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -991,8 +991,8 @@
       "source_type": "remote",
       "download_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.tiktok.extended.txt",
       "sha256": {
-        "sources/hagezi-native-tiktok-aggressive.txt": "4b11e5cd0a552e49f7f92628e25239bfafc733691a5975201e21faeecdb9c86e",
-        "hagezi-native-tiktok-aggressive.srs": "31bd535c71fee67d1f58baa5871fffd3c9c197ee184ea8f12bc31dc0aba3242f"
+        "sources/hagezi-native-tiktok-aggressive.txt": "0cca31455af466d2b5f315f302b4b80821ac840e587218c258b464277f7d53d1",
+        "hagezi-native-tiktok-aggressive.srs": "2a3a7d6b31991462f2031675d8964546314e4e139d04a0c71300fc0350caeefc"
       }
     },
     {
@@ -1018,8 +1018,8 @@
         "issues": "https://github.com/hagezi/dns-blocklists/issues",
         "disclaimer": "https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer",
         "expires": "8 hours",
-        "last modified": "11 Dec 2026 22:18 UTC",
-        "version": "2026.1211.2218.32",
+        "last modified": "18 Dec 2026 22:18 UTC",
+        "version": "2026.1218.2218.25",
         "syntax": "AdBlock",
         "number of entries": "463"
       },
@@ -1036,7 +1036,7 @@
       "source_type": "remote",
       "download_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.lgwebos.txt",
       "sha256": {
-        "sources/hagezi-native-lgwebos.txt": "378facb2b4e1704a302e4e1b41f94879d3a9f185e2f51aa85dba656300a560fc",
+        "sources/hagezi-native-lgwebos.txt": "5fb48f6b083e99da037132108923cae90f65563c0e10569497f6a4b06fdcf522",
         "hagezi-native-lgwebos.srs": "0e9d6477e1ffb0c4ba5251f7b229b75b5b1ff4191edea0d07f69693b1fd5ed5b"
       }
     },
@@ -1142,9 +1142,9 @@
         "title_prefix": "HaGeZi's OPPO & Realme Tracker",
         "count_field": "number of entries"
       },
-      "rule_count": 514,
+      "rule_count": 512,
       "rule_object_count": null,
-      "match_entry_count": 514,
+      "match_entry_count": 512,
       "upstream": {
         "title": "HaGeZi's OPPO & Realme Tracker - blocks built-in trackers from devices, apps, and OSes!",
         "description": "Blocks the OPPO & Realme native trackers baked into devices, services, and operating systems that quietly track what you do.",
@@ -1153,13 +1153,13 @@
         "issues": "https://github.com/hagezi/dns-blocklists/issues",
         "disclaimer": "https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer",
         "expires": "8 hours",
-        "last modified": "07 Dec 2026 12:59 UTC",
-        "version": "2026.1207.1259.02",
+        "last modified": "18 Dec 2026 22:18 UTC",
+        "version": "2026.1218.2218.44",
         "syntax": "AdBlock",
-        "number of entries": "514"
+        "number of entries": "512"
       },
       "conversion": {
-        "compiled_rule_count": 514,
+        "compiled_rule_count": 512,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -1171,8 +1171,8 @@
       "source_type": "remote",
       "download_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.oppo-realme.txt",
       "sha256": {
-        "sources/hagezi-native-oppo-realme.txt": "ef72dfeefe7c12f1bb7dc43aebc3bdd5e9e605750d87505776b1abdc46348eb8",
-        "hagezi-native-oppo-realme.srs": "9a974ba49f11ebf0c548f3cad689b514732a873f47f9981758e03a3d0bb1ac80"
+        "sources/hagezi-native-oppo-realme.txt": "2440767ec3a68cae336b88bde98e0dc44270e8f41739d9d685befa3c52f663e4",
+        "hagezi-native-oppo-realme.srs": "93f32fbf4f1f75e2b7eb1a2065efdab1291bae6cb5a158df0d3fd8da69eaeef6"
       }
     },
     {
@@ -1234,23 +1234,23 @@
         ],
         "count_field": "entries"
       },
-      "rule_count": 218884,
+      "rule_count": 218546,
       "rule_object_count": null,
-      "match_entry_count": 218884,
+      "match_entry_count": 218546,
       "upstream": {
-        "version": "202612182117",
+        "version": "202612190509",
         "title": "oisd big",
         "description": "Block. Don't break.",
         "syntax": "Adblock Plus Filter List",
-        "entries": "218884",
-        "last modified": "2026-12-18T21:17:40+0000",
+        "entries": "218546",
+        "last modified": "2026-12-19T05:09:16+0000",
         "expires": "1 hours",
         "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
         "maintainer": "Stephan van Ruth",
         "homepage": "https://oisd.nl"
       },
       "conversion": {
-        "compiled_rule_count": 218884,
+        "compiled_rule_count": 218546,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -1262,8 +1262,8 @@
       "source_type": "remote",
       "download_url": "https://big.oisd.nl/",
       "sha256": {
-        "sources/oisd-big.txt": "6299e608c2c75c78b9a66b5d92d585a7eb97e42f3969a6a058c57d6735fa5f41",
-        "oisd-big.srs": "21f9a9e80ddf5f5644a4a01e014d18a1d1ce4ac3830c9eaf8537e8141fe9c909"
+        "sources/oisd-big.txt": "cfbab259f4b61e8bab02e05654d3b7399c17e5fb50e778438dc8f436611176e9",
+        "oisd-big.srs": "ad3f34deba7c8c13b5c94b577b2dea339938f155b78a37e660b806589f6489ba"
       }
     },
     {
@@ -1280,23 +1280,23 @@
         ],
         "count_field": "entries"
       },
-      "rule_count": 69346,
+      "rule_count": 69408,
       "rule_object_count": null,
-      "match_entry_count": 69346,
+      "match_entry_count": 69408,
       "upstream": {
-        "version": "202612182119",
+        "version": "202612190510",
         "title": "oisd small",
         "description": "Block. Don't break.",
         "syntax": "Adblock Plus Filter List",
-        "entries": "69346",
-        "last modified": "2026-12-18T21:19:16+0000",
+        "entries": "69408",
+        "last modified": "2026-12-19T05:10:13+0000",
         "expires": "1 hours",
         "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
         "maintainer": "Stephan van Ruth",
         "homepage": "https://oisd.nl"
       },
       "conversion": {
-        "compiled_rule_count": 69346,
+        "compiled_rule_count": 69408,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -1308,8 +1308,8 @@
       "source_type": "remote",
       "download_url": "https://small.oisd.nl/",
       "sha256": {
-        "sources/oisd-small.txt": "71d4639ef7e3d1af0765e9b24d2fe4bec1a74a2790dbcca1a75006d64b19164c",
-        "oisd-small.srs": "a6dec6bfd52aea044c29425c47db25993ab61e01a2dfc8b0b4949af984936e05"
+        "sources/oisd-small.txt": "8790828a8a23d6e848563d431583d494ef08cf9557ecbe5675fc374c72ef7ec6",
+        "oisd-small.srs": "4318a68cd7b1e31b776a13408c15e911f34b415e95e2c1967af0e6322b2bc6aa"
       }
     }
   ]
