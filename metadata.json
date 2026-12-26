@@ -11,15 +11,15 @@
       "validation": {
         "title_prefix": "AdGuard DNS filter"
       },
-      "rule_count": 208961,
+      "rule_count": 209191,
       "rule_object_count": null,
-      "match_entry_count": 208865,
+      "match_entry_count": 209095,
       "upstream": {
         "title": "AdGuard DNS filter",
         "description": "Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.",
         "homepage": "https://github.com/AdguardTeam/AdguardSDNSFilter",
         "license": "https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE",
-        "last modified": "2026-12-26T06:12:45.733Z",
+        "last modified": "2026-12-26T20:07:15.677Z",
         "source name": "AdGuard Base filter ad servers",
         "source": "https://adguardteam.github.io/AdguardFilters/BaseFilter/sections/adservers.txt",
         "good": "||doubleclick.net^$third-party",
@@ -135,7 +135,7 @@
         "watson news app for ios https": "//github.com/AdguardTeam/AdguardFilters/issues/4524"
       },
       "conversion": {
-        "compiled_rule_count": 208865,
+        "compiled_rule_count": 209095,
         "badfilter_rules": [
           "||tn.porngo.xxx^$badfilter",
           "||pl.ua^$badfilter",
@@ -287,8 +287,8 @@
       "source_type": "remote",
       "download_url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "sha256": {
-        "sources/adguard-dns-filter.txt": "3f93b631b5d171e0a04eeeb80d2bce7fd381c02f6fa33e69eede0680fc8442f8",
-        "adguard-dns-filter.srs": "3aec27c32ac980ead8c640be6f2619b0e2109c5f5bc760e9a45cbd55043eaf3e"
+        "sources/adguard-dns-filter.txt": "ebf26ff5c85964c34cacaf8a36fea47a40e64958d13533ebc8ff4eabeb0cbe51",
+        "adguard-dns-filter.srs": "83db14a581ea90222a2e6b83ba56598b50f1b0492ae5646241708129d907212b"
       }
     },
     {
@@ -511,9 +511,9 @@
         "title_prefix": "HaGeZi's Threat Intelligence Feeds",
         "count_field": "number of entries"
       },
-      "rule_count": 860720,
+      "rule_count": 867805,
       "rule_object_count": null,
-      "match_entry_count": 860720,
+      "match_entry_count": 867805,
       "upstream": {
         "title": "HaGeZi's Threat Intelligence Feeds - a serious security boost (recommended)",
         "description": "This blocklist targets malware, cryptojacking, scams, spam, and phishing. It blocks domains known for spreading malware, running phishing attacks, and hosting command-and-control servers.",
@@ -523,13 +523,13 @@
         "issues": "https://github.com/hagezi/dns-blocklists/issues",
         "disclaimer": "https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer",
         "expires": "8 hours",
-        "last modified": "25 Dec 2026 22:28 UTC",
-        "version": "2026.1225.2228.49",
+        "last modified": "26 Dec 2026 14:52 UTC",
+        "version": "2026.1226.1452.24",
         "syntax": "AdBlock",
-        "number of entries": "860720"
+        "number of entries": "867805"
       },
       "conversion": {
-        "compiled_rule_count": 860720,
+        "compiled_rule_count": 867805,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -541,8 +541,8 @@
       "source_type": "remote",
       "download_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.txt",
       "sha256": {
-        "sources/hagezi-tif-full.txt": "b44ca0a9f133e6fb86d3d8c74224a540e3e7f3c6f2d1631941d08f86d05d5bc3",
-        "hagezi-tif-full.srs": "755ef4c142ccbe4696c8229a71fc24304eb255a8006c3b64fff8dbb043052a80"
+        "sources/hagezi-tif-full.txt": "3a80957a92d9c16a863ba9613a3778ee6c9711cef55dcdfc017107e7fa0c522c",
+        "hagezi-tif-full.srs": "5cda414f81a22cdd8dad5ad48b68b989fb0526e0dcef186619d12a762e7681b7"
       }
     },
     {
@@ -557,9 +557,9 @@
         "title_prefix": "HaGeZi's Multi PRO -",
         "count_field": "number of entries"
       },
-      "rule_count": 241079,
+      "rule_count": 241370,
       "rule_object_count": null,
-      "match_entry_count": 241079,
+      "match_entry_count": 241370,
       "upstream": {
         "title": "HaGeZi's Multi PRO - extended protection (recommended)",
         "description": "Big broom edition. Cleans up the internet and protects your privacy. Blocks ads, trackers, metrics, telemetry, phishing, malware, scams, fakes, cryptojacking, and other junk.",
@@ -569,13 +569,13 @@
         "issues": "https://github.com/hagezi/dns-blocklists/issues",
         "disclaimer": "https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer",
         "expires": "8 hours",
-        "last modified": "25 Dec 2026 22:39 UTC",
-        "version": "2026.1225.2239.33",
+        "last modified": "26 Dec 2026 15:04 UTC",
+        "version": "2026.1226.1504.48",
         "syntax": "AdBlock",
-        "number of entries": "241079"
+        "number of entries": "241370"
       },
       "conversion": {
-        "compiled_rule_count": 241079,
+        "compiled_rule_count": 241370,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -587,8 +587,8 @@
       "source_type": "remote",
       "download_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt",
       "sha256": {
-        "sources/hagezi-pro.txt": "8a6d8af74ba586f7aa59a16a79584bcbd310a1eb70244e77b5cbb5617bf9413b",
-        "hagezi-pro.srs": "b75df0ad0129352b96ae902615e4485b893a41714c1424443ac63c3243050651"
+        "sources/hagezi-pro.txt": "1ff374761158988817fdc0fbc325541c69db622fa02114ce4ac544864639666f",
+        "hagezi-pro.srs": "06776e2205e1c5b0572818691c75524fcdc7fae16c53ecfa311b4921cb938fbb"
       }
     },
     {
@@ -603,9 +603,9 @@
         "title_prefix": "HaGeZi's Threat Intelligence Feeds - medium version",
         "count_field": "number of entries"
       },
-      "rule_count": 270866,
+      "rule_count": 260913,
       "rule_object_count": null,
-      "match_entry_count": 270866,
+      "match_entry_count": 260913,
       "upstream": {
         "title": "HaGeZi's Threat Intelligence Feeds - medium version (best for browser/mobile ad blockers)",
         "description": "A medium-sized version of the TIF list, built for ad blockers that struggle with the full-size version. Includes only the most important feeds.",
@@ -614,13 +614,13 @@
         "issues": "https://github.com/hagezi/dns-blocklists/issues",
         "disclaimer": "https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer",
         "expires": "8 hours",
-        "last modified": "25 Dec 2026 22:32 UTC",
-        "version": "2026.1225.2232.12",
+        "last modified": "26 Dec 2026 14:56 UTC",
+        "version": "2026.1226.1456.07",
         "syntax": "AdBlock",
-        "number of entries": "270866"
+        "number of entries": "260913"
       },
       "conversion": {
-        "compiled_rule_count": 270866,
+        "compiled_rule_count": 260913,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -632,8 +632,8 @@
       "source_type": "remote",
       "download_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.medium.txt",
       "sha256": {
-        "sources/hagezi-tif-medium.txt": "da072bc964cb680405e6fb16af2a8e3b23400fed39027e472f224894b7157284",
-        "hagezi-tif-medium.srs": "2e6ee28bf19d8006606ceba199f86ec96861da15b6499b7b121160e5510a1993"
+        "sources/hagezi-tif-medium.txt": "cf8bbf1181ff99f0de66f1c5f83dff20442b707a328a745d9c89c9f2e2477df4",
+        "hagezi-tif-medium.srs": "b59b0d24c27e503379176470910c45231ffa24cfad146a3d196f40a768e168da"
       }
     },
     {
@@ -648,9 +648,9 @@
         "title_prefix": "HaGeZi's Threat Intelligence Feeds - mini version",
         "count_field": "number of entries"
       },
-      "rule_count": 124560,
+      "rule_count": 124599,
       "rule_object_count": null,
-      "match_entry_count": 124560,
+      "match_entry_count": 124599,
       "upstream": {
         "title": "HaGeZi's Threat Intelligence Feeds - mini version (best for browser/mobile ad blockers)",
         "description": "A size-optimized version of the TIF Medium list, for ad blockers that even struggle with that one.",
@@ -659,13 +659,13 @@
         "issues": "https://github.com/hagezi/dns-blocklists/issues",
         "disclaimer": "https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer",
         "expires": "8 hours",
-        "last modified": "25 Dec 2026 22:32 UTC",
-        "version": "2026.1225.2232.54",
+        "last modified": "26 Dec 2026 14:57 UTC",
+        "version": "2026.1226.1457.08",
         "syntax": "AdBlock",
-        "number of entries": "124560"
+        "number of entries": "124599"
       },
       "conversion": {
-        "compiled_rule_count": 124560,
+        "compiled_rule_count": 124599,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -677,8 +677,8 @@
       "source_type": "remote",
       "download_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.mini.txt",
       "sha256": {
-        "sources/hagezi-tif-mini.txt": "84756c1be37b12e2d26024572f331a7fa1362544dd0105f14660b1df6b8fa5f6",
-        "hagezi-tif-mini.srs": "8d893b4a6918a866d57e44ab884d5aa4654c857c386e75d27e468170bdba2490"
+        "sources/hagezi-tif-mini.txt": "6bc1131e52e5cac7c23c85ab2e8834c88dbc274bf3ca66a072d6a41b767056be",
+        "hagezi-tif-mini.srs": "4252b9945f6ca1e85f85843bc80e5e5bf4c28484e4d8de76d9de43df93781bd1"
       }
     },
     {
@@ -1235,23 +1235,23 @@
         ],
         "count_field": "entries"
       },
-      "rule_count": 218426,
+      "rule_count": 218493,
       "rule_object_count": null,
-      "match_entry_count": 218426,
+      "match_entry_count": 218493,
       "upstream": {
-        "version": "202612260607",
+        "version": "202612262109",
         "title": "oisd big",
         "description": "Block. Don't break.",
         "syntax": "Adblock Plus Filter List",
-        "entries": "218426",
-        "last modified": "2026-12-26T06:07:38+0000",
+        "entries": "218493",
+        "last modified": "2026-12-26T21:09:57+0000",
         "expires": "1 hours",
         "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
         "maintainer": "Stephan van Ruth",
         "homepage": "https://oisd.nl"
       },
       "conversion": {
-        "compiled_rule_count": 218426,
+        "compiled_rule_count": 218493,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -1263,8 +1263,8 @@
       "source_type": "remote",
       "download_url": "https://big.oisd.nl/",
       "sha256": {
-        "sources/oisd-big.txt": "0f1081bcf2123746b27f96a3a81028f3be3efa404e87ee8c7286af84d7857b79",
-        "oisd-big.srs": "866a6b170ba84cd35f60148c8c34d340282427c914701df8f230c2abc231951d"
+        "sources/oisd-big.txt": "86b2d5801f516046dc1e335a51a7d829b4dd5fa135ec618a4e6cc9d505944494",
+        "oisd-big.srs": "e9e498eec3d87431749e578e8af12e9abd4b8d9a853e6c97c0089c3595cb48c5"
       }
     },
     {
@@ -1281,23 +1281,23 @@
         ],
         "count_field": "entries"
       },
-      "rule_count": 69819,
+      "rule_count": 69969,
       "rule_object_count": null,
-      "match_entry_count": 69819,
+      "match_entry_count": 69969,
       "upstream": {
-        "version": "202612260006",
+        "version": "202612261711",
         "title": "oisd small",
         "description": "Block. Don't break.",
         "syntax": "Adblock Plus Filter List",
-        "entries": "69819",
-        "last modified": "2026-12-26T00:06:05+0000",
+        "entries": "69969",
+        "last modified": "2026-12-26T17:11:35+0000",
         "expires": "1 hours",
         "license": "https://github.com/sjhgvr/oisd/blob/main/LICENSE",
         "maintainer": "Stephan van Ruth",
         "homepage": "https://oisd.nl"
       },
       "conversion": {
-        "compiled_rule_count": 69819,
+        "compiled_rule_count": 69969,
         "badfilter_rules": [],
         "disabled_rules": [],
         "rewritten_rules": [],
@@ -1309,8 +1309,8 @@
       "source_type": "remote",
       "download_url": "https://small.oisd.nl/",
       "sha256": {
-        "sources/oisd-small.txt": "f1af7c73cfdb67709cfab8661011fa53580f719f77dc2c52a2004129a0002c54",
-        "oisd-small.srs": "ad75401b0daa25f6de4d82b739f0998ef71759a83869ad66fd697d89cbe8beb5"
+        "sources/oisd-small.txt": "2ae5c783d982e088139d0d7ac8a365b8f65a8e028690abe89a587878fe4c5afd",
+        "oisd-small.srs": "6e94d8c22bbca9404d440fad05fecd81d212d774f80fac80ffba48087e1016e3"
       }
     }
   ]
